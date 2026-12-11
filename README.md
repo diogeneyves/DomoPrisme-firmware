@@ -1,5 +1,7 @@
 # Écran énergie : installation et mode d'emploi
 
+> 🖥️ **Essayer l'interface sans le matériel** : [télécharger le simulateur (Mac et Windows)](https://github.com/diogeneyves/DomoPrisme-simulateur)
+
 Cet écran tactile de 7 pouces affiche en direct ce que produit et consomme la maison : production solaire, consommation, réseau (prélevé ou injecté), batteries, compteur avec tarif jour / nuit, historique sur carte micro-SD et alarmes. Il fonctionne seul : pas de serveur, pas de cloud.
 
 ![Accueil](ecrans/accueil.png)
