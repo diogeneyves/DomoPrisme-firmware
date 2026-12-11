@@ -1,6 +1,14 @@
 # Écran énergie : installation et mode d'emploi
 
-> 🖥️ **Essayer l'interface sans le matériel** : [télécharger le simulateur (Mac et Windows)](https://github.com/diogeneyves/DomoPrisme-simulateur)
+> **Un écran dédié pour votre énergie solaire, sans serveur ni abonnement**
+>
+> Écran tactile de 7 pouces qui affiche en direct la production solaire, le réseau (via le port P1), les batteries et le compteur avec tarif Jour/Nuit. Il fonctionne seul : tout est lu en local, sans cloud. Il garde l'historique sur carte micro-SD et dispose d'une page web et d'alarmes.
+>
+> **Pour qui ?** Pour ceux qui veulent un affichage dédié, sans installer ni faire tourner de serveur. Si vous utilisez déjà Home Assistant, des projets comme [SmartPhoton](https://smartphoton.ch) offrent une supervision très complète d'onduleurs Voltronic et de batteries Pylontech ou JK BMS.
+>
+> **À savoir :** projet pour bricoleurs. Le port P1 doit être activé chez votre gestionnaire de réseau, et un module ou un adaptateur est nécessaire pour l'onduleur et les batteries.
+>
+> 🖥️ **Essayez l'interface sans le matériel** : [télécharger le simulateur (Mac et Windows)](https://github.com/diogeneyves/DomoPrisme-simulateur)
 
 Cet écran tactile de 7 pouces affiche en direct ce que produit et consomme la maison : production solaire, consommation, réseau (prélevé ou injecté), batteries, compteur avec tarif jour / nuit, historique sur carte micro-SD et alarmes. Il fonctionne seul : pas de serveur, pas de cloud.
 
